@@ -23,7 +23,6 @@
 .classpath
 .project
 .settings/
-.vscode/*
 .ccls-cache
 
 # This file, on the master branch, should never exist or be checked-in.
@@ -158,3 +157,5 @@ app.*.symbols
 .python-version
 .gclient_previous_custom_vars
 .gclient_previous_sync_commits
+config.bat
+node_modules
